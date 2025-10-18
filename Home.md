@@ -21,13 +21,13 @@ Wiki ini berisi:
 
 | Minggu | Topik                                              | Link                   |
 | :----: | :------------------------------------------------- | :--------------------- |
-|  🗓️ 1 | Pengenalan Python, Variabel, dan Tipe Data         | [Minggu 1](./Minggu-1) |
-|  🗓️ 2 | Percabangan dan Perulangan                         | [Minggu 2](./Minggu-2) |
-|  🗓️ 3 | Fungsi dan Struktur Data (List, Tuple, Dictionary) | [Minggu 3](./Minggu-3) |
-|  🗓️ 4 | File Handling, Error Handling, dan OOP Dasar       | [Minggu 4](./Minggu-4) |
-|  🗓️ 5 | Inheritance, Modul, DateTime, dan Random           | [Minggu 5](./Minggu-5) |
-|  🗓️ 6 | Proyek Intermediate (Menu App, Validasi Input)     | [Minggu 6](./Minggu-6) |
-|  🗓️ 7 | JSON, CSV, API, dan OOP Lanjutan                   | [Minggu 7](./Minggu-7) |
+|  🗓️ 1 | Pengenalan Python, Variabel, dan Tipe Data         | [Minggu 1](./Minggu-1-—-Dasar-Python-🐍) |
+|  🗓️ 2 | Percabangan dan Perulangan                         | [Minggu 2](./Minggu-2-—-Percabangan-&-Perulangan) |
+|  🗓️ 3 | Fungsi dan Struktur Data (List, Tuple, Dictionary) | [Minggu 3](./Minggu-3-—-Fungsi-&-Struktur-Data-Lanjutan) |
+|  🗓️ 4 | File Handling, Error Handling, dan OOP Dasar       | [Minggu 4](./Minggu-4-—-File-Handling,-Error-Handling,-dan-OOP-Dasar) |
+|  🗓️ 5 | Inheritance, Modul, DateTime, dan Random           | [Minggu 5](./Minggu-5-—-Inheritance,-Modul,-DateTime,-dan-Mini-Project) |
+|  🗓️ 6 | Proyek Intermediate (Menu App, Validasi Input)     | [Minggu 6](./Minggu-6-—-Error-Fixing-&-Menu-Utama-(Integrasi-Fungsi)) |
+|  🗓️ 7 | JSON, CSV, API, dan OOP Lanjutan                   | [Minggu 7](./Minggu-7-—-File-JSON,-CSV,-OOP-Lanjutan,-dan-Modul-Eksternal) |
 
 ---
 
