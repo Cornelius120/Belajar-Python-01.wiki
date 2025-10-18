@@ -167,4 +167,4 @@ C:\Users\User\Downloads\Belajar Python\
 ## ✅ Selesai!
 
 Selamat, kamu sudah siap untuk mulai belajar Python di proyek ini. 🐍🎓
-Lanjut ke halaman berikutnya 👉 **[[Minggu 1 — Dasar Python](https://github.com/c/Minggu-1)](./Minggu-1)** untuk mulai menulis kode pertamamu!
+Lanjut ke halaman berikutnya 👉 **[[Minggu 1 — Dasar Python](https://github.com/Cornelius120/Belajar-Python-01/wiki/Minggu-1)](./Minggu-1)** untuk mulai menulis kode pertamamu!
